@@ -1,0 +1,8 @@
+rust-os-bare-metal/
+├── Cargo.toml          # Rust dependencies and configuration
+├── x86_64-rust_os.json # Rust target specification
+├── build.sh            # Automated build script
+├── run.sh             # QEMU execution script
+├── rust-os.iso        # Generated bootable ISO
+└── src/
+    └── main.rs        # Main kernel source code
